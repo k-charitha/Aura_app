@@ -1,0 +1,7 @@
+{
+  "name": "Aura Task: Professional Flow",
+  "description": "A high-performance, iOS-inspired task management suite for busy professionals featuring AI-driven scheduling and minimalist dark aesthetics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
